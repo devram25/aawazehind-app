@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "828538250250",
+    "firebase_url": "https://brain-booster-8a2e9-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "brain-booster-8a2e9",
+    "storage_bucket": "brain-booster-8a2e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828538250250:android:06a0b62fcdedb546a66bf3",
+        "android_client_info": {
+          "package_name": "bb.siliconcorporation.in"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "828538250250-ecjf8ehiarojckk1l1ba8tlt79g65rn1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "bb.siliconcorporation.in",
+            "certificate_hash": "07deff199fe4f0f058060f97c33c95c1817ea651"
+          }
+        },
+        {
+          "client_id": "828538250250-mgis3da77uii9e9m918ev4s58kpe58vj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArkpwwApyEt4ajVqXxqMdFLvOaYK9gEdw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "828538250250-mgis3da77uii9e9m918ev4s58kpe58vj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
